@@ -1,3 +1,7 @@
+# Compiled files
 *.exe
 *.out
 *.o
+
+# Temporary files
+tempCodeRunnerFile.c
